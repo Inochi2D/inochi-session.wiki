@@ -1,4 +1,27 @@
-## Functions
+# Enabling expression bindings
+To switch a Binding over to Expression mode, right click the title of the binding, then click Type->Expression Binding  
+![image](https://user-images.githubusercontent.com/7032834/181593580-f30625a4-dc1c-4c62-b05b-47b42072e240.png)
+
+# Overview
+![image](https://user-images.githubusercontent.com/7032834/181594832-f18f9d0a-4f67-4f54-9f45-fc9b0cd9e9a7.png)
+
+### Dampening
+The dampening value allows you to tell Inochi Session to automatically smoothen out the values your expression puts out, you can use this if your expression seems jarring. The higher the value the smoother and slower the transition will be.
+
+### Expression
+The text box where you put your mathematical expression, you can check the [Functions](#functions) table to see which functions you are able to put in to your expression
+
+### Output/Status area
+The output and status error will both show you the output value of your expression at the given time, but also show any errors or warnings thay may pop up, such as:
+![image](https://user-images.githubusercontent.com/7032834/181595568-485b921a-2207-45f7-905a-dd58ba78f6c3.png)
+![image](https://user-images.githubusercontent.com/7032834/181595520-d7e6a1e2-f0bc-4ea9-943c-695c9fd7dc55.png)
+![image](https://user-images.githubusercontent.com/7032834/181595455-9b80acd1-f1d9-4985-8a15-97f581c4a8ad.png)
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+# Functions
 | Function Signature                                               | Description                                                               | Value Range                |
 |------------------------------------------------------------------|---------------------------------------------------------------------------|----------------------------|
 | BLEND(name: string)                                              | Gets a blendshape with the specified name                                 | 0..1                       |
