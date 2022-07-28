@@ -32,7 +32,8 @@ usin(time())
 ```  
 This will result in the following motion
 
-https://user-images.githubusercontent.com/7032834/181597964-5a6c3816-0ab8-46e4-b2bb-2109e0ddcff3.mp4  
+https://user-images.githubusercontent.com/7032834/181597964-5a6c3816-0ab8-46e4-b2bb-2109e0ddcff3.mp4
+
 *[Aka](https://github.com/Inochi2D/example-models#aka) by [seagetch](https://twitter.com/seagetch)*
 
 
