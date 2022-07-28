@@ -9,7 +9,10 @@ To switch a Binding over to Expression mode, right click the title of the bindin
 The dampening value allows you to tell Inochi Session to automatically smoothen out the values your expression puts out, you can use this if your expression seems jarring. The higher the value the smoother and slower the transition will be.
 
 ### Expression
-The text box where you put your mathematical expression, you can check the [Functions](#functions) table to see which functions you are able to put in to your expression
+The text box where you put your mathematical expression, you can check the [Functions](#functions) table to see which functions you are able to put in to your expression. There's a few rules to know when writing an expression:  
+ 1. Expressions go from 0..1, any value below 0 or above 1 are deemed invalid and are clamped and will generate a warning.
+ 2. Expressions can only contain numbers and expressions evaluating to numbers.
+ 3. Expressions can only return a single value, any extra values returned are promptly ignored.
 
 ### Output/Status area
 The output and status error will both show you the output value of your expression at the given time, but also show any errors or warnings thay may pop up, such as:  
