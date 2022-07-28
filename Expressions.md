@@ -33,7 +33,7 @@
 | cubic(x: number, tx: number, y: number, ty: number, float value) | Interpolates between x and y with tx and ty as anchors of a cubic spline. | x..y                       |
 | atan2(y: number, x: number)                                      | Gets the arc tangent of y / x in a range of -pi..+pi.                     | -pi..+pi                   |
 | degrees(value: number)                                           | Gets the value converted from radians to degrees                          | -180..180                  |
-| radians(value: number)                                           | Gets the value converted from degrees to radians                          | -tau..tau                  |
+| radians(value: number)                                           | Gets the value converted from degrees to radians                          | -tau..+tau                 |
 
 # Syntax
 The syntax of Expression bindings is that of the scripting language [Lua](https://www.lua.org/).  
