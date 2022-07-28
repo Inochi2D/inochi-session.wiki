@@ -12,7 +12,7 @@ The dampening value allows you to tell Inochi Session to automatically smoothen 
 The text box where you put your mathematical expression, you can check the [Functions](#functions) table to see which functions you are able to put in to your expression
 
 ### Output/Status area
-The output and status error will both show you the output value of your expression at the given time, but also show any errors or warnings thay may pop up, such as:
+The output and status error will both show you the output value of your expression at the given time, but also show any errors or warnings thay may pop up, such as:  
 ![image](https://user-images.githubusercontent.com/7032834/181595568-485b921a-2207-45f7-905a-dd58ba78f6c3.png)
 ![image](https://user-images.githubusercontent.com/7032834/181595520-d7e6a1e2-f0bc-4ea9-943c-695c9fd7dc55.png)
 ![image](https://user-images.githubusercontent.com/7032834/181595455-9b80acd1-f1d9-4985-8a15-97f581c4a8ad.png)
