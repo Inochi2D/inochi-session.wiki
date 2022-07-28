@@ -24,6 +24,19 @@ The output and status area will both show you the output value of your expressio
 &nbsp;
 &nbsp;
 
+# Your First Expression
+As a first example of an expression, we can animate a Breathe parameter using math expressions to follow a sine wave.  
+Using `usin` (unsigned sine wave) and `time`, we can combine the current time with a sine wave going from 0 to 1, which results in a breathing motion, like this.
+```lua
+usin(time())
+```  
+This will result in the following motion
+
+https://user-images.githubusercontent.com/7032834/181597964-5a6c3816-0ab8-46e4-b2bb-2109e0ddcff3.mp4  
+*[Aka](https://github.com/Inochi2D/example-models#aka) by [seagetch](https://twitter.com/seagetch)*
+
+
+
 # Functions
 | Function Signature                                               | Description                                                               | Value Range                |
 |------------------------------------------------------------------|---------------------------------------------------------------------------|----------------------------|
