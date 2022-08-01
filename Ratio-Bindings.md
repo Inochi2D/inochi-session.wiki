@@ -51,7 +51,7 @@ For example a range of `0.5..1` will make so that the tracking data will always 
 
 # Examples
 ![image](https://user-images.githubusercontent.com/7032834/182058118-9b34b6b8-ac08-43f6-84f1-d5c415cee779.png)  
-_The ftEyeXLeft in this case goes from -1 to 1, as such we set the input to be in that range._
+_The ftEyeXRight in this case goes from -1 to 1, as such we set the input to be in that range._
 
 &nbsp;
 
