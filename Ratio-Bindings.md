@@ -5,7 +5,7 @@
 
 ### Reset Button
 The reset button will remove any tracking binding data for that parameter.  
-If you just wish to change the tracking input source then use the [Tracking Source](#tracking-source)dropdown
+If you just wish to change the tracking input source then use the [Tracking Source](#tracking-source) dropdown
 
 &nbsp;
 
