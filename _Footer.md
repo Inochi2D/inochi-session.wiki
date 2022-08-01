@@ -1,0 +1,1 @@
+Was your question not covered by the Wiki? Feel free to join our [Discord Server](https://discord.com/invite/abnxwN6r9v), and drop your question in our #support channel.
