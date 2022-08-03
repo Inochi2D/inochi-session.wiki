@@ -68,7 +68,7 @@ This will result in the following motion
 | round(value: number)                                             | Rounds the specified value to nearest integer.                            | -infinity..+infinity       |
 | min(a: number, b: number)                                        | Gets the smallest of the 2 passed values.                                 | -infinity..+infinity       |
 | max(a: number, b: number)                                        | Gets the biggest of the 2 passed values.                                  | -infinity..+infinity       |
-| clamp(a: number, b: number, value: number)                       | Clamps the value between a..b                                             | a..b                       |
+| clamp(value: number, a: number, b: number)                       | Clamps the value between a..b                                             | a..b                       |
 | lerp(x: number, min: number, max: number)                        | Linearly interpolates between min and max.                                | min..max                   |
 | cubic(x: number, tx: number, y: number, ty: number, float value) | Interpolates between x and y with tx and ty as anchors of a cubic spline. | x..y                       |
 | atan2(y: number, x: number)                                      | Gets the arc tangent of y / x in a range of -pi..+pi.                     | -pi..+pi                   |
